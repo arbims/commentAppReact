@@ -1,0 +1,71 @@
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: #FFFFFF91;
+  text-align: center;
+}
+.custom_spinner {
+  position: absolute;
+  top: 60%;
+}
+
+.author {
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.date {
+	font-size: 12px;
+	color: gray;
+	margin-left: 20px;
+}
+
+.text {
+	margin: 10px 0px;
+	font-size: 14px;
+}
+
+.metadata {
+	margin-bottom: 20px;
+}
+
+.avatar img {
+	width: 40px;
+	margin-top: 5px;
+}
+
+.btn-comment {
+	background-color: #0c73b4;
+	border-color: #0c73b4;
+	font-size: 14px;
+}
+
+.btn-danger {
+	font-size: 14px;
+	margin-left: 10px;
+}
+
+.action a {
+	font-size: 14px;
+	color: gray;
+	text-decoration: none;
+	transition: font-weight .4s ease-in-out;
+}
+
+.action a:hover {
+	font-weight: bold;
+}
+
+.delete {
+	color: #f03636;
+	font-size: 14px;
+	padding-left: 10px;
+	cursor: pointer;
+	text-decoration: none;
+}
+.delete:hover {
+	color: #FF0000;
+}
